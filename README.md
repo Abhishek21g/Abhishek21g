@@ -3,6 +3,8 @@
 └─$ receipt show --profile
 ```
 
+> **enaguthi.com** · systems · compilers · GPU/HPC · artifacts as the API
+
 ### whoami
 
 | key | value |
