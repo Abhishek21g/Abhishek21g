@@ -3,7 +3,7 @@
 └─$ receipt show --profile
 ```
 
-> **enaguthi.com** · systems · compilers · GPU/HPC · artifacts as the API
+> **enaguthi.com** · systems · compilers · GPU/HPC · M.S. AI @ Oregon State
 
 ### whoami
 
@@ -11,52 +11,52 @@
 | --- | --- |
 | **Name** | Abhishek Enaguthi |
 | **Handle** | `Abhishek21g` |
-| **Roles** | Systems · Compilers · GPU/HPC · ML infra |
-| **Stack** | LLVM/ROCm · Python · ONNX · reproducible artifacts |
-| **Uni** | CS @ Oregon State · 3.95 GPA |
+| **Focus** | Compilers · GPU/HPC · distributed ML infra · flight-software tooling |
+| **Stack** | LLVM/ROCm · Python · JAX/PyTorch · reproducible artifacts |
+| **Education** | M.S. Artificial Intelligence + B.S. CS (AI) · Oregon State · 4.0 / 3.95 GPA |
 | **Site** | [enaguthi.com](https://enaguthi.com) |
-| **Location** | Portland, OR |
+| **Shipped** | [mocki.dev](https://mocki.dev) · [leetfut.mocki.dev](https://leetfut.mocki.dev) |
 
-I build things with a **plan → run → doctor → report** discipline: deterministic by construction, artifacts as the API, failure modes tested first-class.
+I build with **plan → run → doctor → report**: deterministic runs, receipt JSON, failure modes tested first-class.
 
 ---
 
-### projects — flagship
+### pinned — flagship repos
 
 | project | what it does | link |
 | --- | --- | --- |
-| **enaguthi.com** | Portfolio OS — projects, blog, live demos | [enaguthi.com](https://enaguthi.com) |
-| **Mocki** | Product UX experiments | [mocki.dev](https://mocki.dev) |
-| **compile-your-language** | Educational compiler from scratch | [repo](https://github.com/Abhishek21g/compile-your-language) |
-| **Tinker Workbench** | Post-training lab assistant — cost, drift, checkpoint trust | [repo](https://github.com/Abhishek21g/tinker-workbench) · [demo](https://enaguthi.com/tinker-workbench/site/) |
-| **Interaction Bench** | Real-time voice AI benchmarks (pipeline trilemma) | [repo](https://github.com/Abhishek21g/interaction-bench) |
-| **1x World Model Workbench** | World-model eval receipts + action-conditioning audit | [repo](https://github.com/Abhishek21g/1x-world-model-workbench) · [demo](https://enaguthi.com/1x-world-model-workbench/site/) |
+| **Mocki** | Multi-agent AI mock interviews — live product | [mocki.dev](https://mocki.dev) · [repo](https://github.com/Abhishek21g/Mocki) |
+| **LeetFut** | LeetCode stats as a World-Cup player card | [leetfut.mocki.dev](https://leetfut.mocki.dev) · [repo](https://github.com/Abhishek21g/leetfut) |
+| **Tinker Workbench** | Post-training lab assistant — cost, drift, checkpoint trust | [demo](https://enaguthi.com/tinker-workbench/site/) · [repo](https://github.com/Abhishek21g/tinker-workbench) |
+| **compile-your-language** | Educational compiler from scratch (LLVM) | [repo](https://github.com/Abhishek21g/compile-your-language) |
+| **bluestart** | ROCm on IBM POWER9 — CUDA via HIPify | [repo](https://github.com/Abhishek21g/bluestart) |
+| **F' Deploy Preflight** | Flight-software topology receipts before HITL | [demo](https://enaguthi.com/fprime-preflight/site/) · [repo](https://github.com/Abhishek21g/fprime-preflight) |
 
 ---
 
-### demos — live
+### demos — curated on enaguthi.com
 
 ```text
-$ open ~/demos
+$ open ~/demos   # full portfolio OS at enaguthi.com
 ```
 
-- [Tinker Workbench](https://enaguthi.com/tinker-workbench/site/) — post-training observability
-- [1x World Model Workbench](https://enaguthi.com/1x-world-model-workbench/site/) — rollout inspection
-- [LeetFut](https://leetfut.mocki.dev) — LeetCode stats as a player card
-- [Hexo SIA Eval](https://enaguthi.com/hexo-sia-eval/site/) — self-improvement run receipts
-- [Ramp Agent Kit](https://enaguthi.com/ramp-agent-kit/site/) — finance agent reliability harness
+- [Hexo SIA Eval](https://enaguthi.com/hexo-sia-eval/site/) · [WOSAC Preflight](https://enaguthi.com/wosac-preflight/site/) · [Ramp Agent Kit](https://enaguthi.com/ramp-agent-kit/site/)
+- [Skydio Mission Preflight](https://enaguthi.com/skydio-mission-preflight/site/) · [CADRE Mission Oracle](https://enaguthi.com/cadre-mission-oracle/site/)
 
-*More repos exist for upstream PRs — this list is curated, not exhaustive.*
+*Campaign workbenches live on the site — this GitHub profile is curated for shipped tools + upstream PRs.*
 
 ---
 
-### upstream — open contributions
+### upstream — contributions
 
 | repo | PR | topic |
 | --- | --- | --- |
+| `nasa/fprime` | [#5369](https://github.com/nasa/fprime/pull/5369) open · [#5373](https://github.com/nasa/fprime/pull/5373) merged | Flight software — FileDownlink, CMake guards |
 | `thinking-machines-lab/tinker-cookbook` | [#798](https://github.com/thinking-machines-lab/tinker-cookbook/pull/798) | Training run artifact summaries |
 | `1x-technologies/1xgpt` | [#29](https://github.com/1x-technologies/1xgpt/pull/29) | Teacher-forced generation mask |
 | `janestreet/magic-trace` | [#380–#383](https://github.com/janestreet/magic-trace/pulls?q=is%3Apr+author%3AAbhishek21g) | Intel PT tracing / validation |
+
+**Next PR queue:** `Physical-Intelligence/openpi#983` · `danopstech/starlink#37` · `modal-labs/modal-client#3992`
 
 ---
 
@@ -74,5 +74,5 @@ $ receipt contact --export
 ---
 
 ```text
-└─$ # artifacts > demos. ship receipts, not hype.
+└─$ # merged upstream PRs > 50 empty workbench repos. ship receipts, not hype.
 ```
